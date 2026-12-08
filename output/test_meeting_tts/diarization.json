@@ -1,0 +1,107 @@
+[
+  {
+    "start": 0.03,
+    "end": 8.45,
+    "speaker": "Speaker 1"
+  },
+  {
+    "start": 8.97,
+    "end": 10.83,
+    "speaker": "Speaker 2"
+  },
+  {
+    "start": 11.4,
+    "end": 12.89,
+    "speaker": "Speaker 2"
+  },
+  {
+    "start": 13.45,
+    "end": 16.82,
+    "speaker": "Speaker 1"
+  },
+  {
+    "start": 17.43,
+    "end": 21.7,
+    "speaker": "Speaker 2"
+  },
+  {
+    "start": 22.27,
+    "end": 25.8,
+    "speaker": "Speaker 3"
+  },
+  {
+    "start": 26.27,
+    "end": 28.4,
+    "speaker": "Speaker 3"
+  },
+  {
+    "start": 28.9,
+    "end": 33.04,
+    "speaker": "Speaker 1"
+  },
+  {
+    "start": 33.6,
+    "end": 34.2,
+    "speaker": "Speaker 3"
+  },
+  {
+    "start": 34.76,
+    "end": 37.92,
+    "speaker": "Speaker 1"
+  },
+  {
+    "start": 38.44,
+    "end": 42.17,
+    "speaker": "Speaker 3"
+  },
+  {
+    "start": 42.59,
+    "end": 47.58,
+    "speaker": "Speaker 1"
+  },
+  {
+    "start": 48.14,
+    "end": 51.2,
+    "speaker": "Speaker 2"
+  },
+  {
+    "start": 51.7,
+    "end": 55.48,
+    "speaker": "Speaker 1"
+  },
+  {
+    "start": 56.06,
+    "end": 58.0,
+    "speaker": "Speaker 1"
+  },
+  {
+    "start": 58.0,
+    "end": 58.03,
+    "speaker": "Speaker 3"
+  },
+  {
+    "start": 58.03,
+    "end": 58.05,
+    "speaker": "Speaker 1"
+  },
+  {
+    "start": 58.76,
+    "end": 62.79,
+    "speaker": "Speaker 1"
+  },
+  {
+    "start": 63.36,
+    "end": 64.73,
+    "speaker": "Speaker 2"
+  },
+  {
+    "start": 65.3,
+    "end": 68.73,
+    "speaker": "Speaker 3"
+  },
+  {
+    "start": 69.25,
+    "end": 76.63,
+    "speaker": "Speaker 1"
+  }
+]

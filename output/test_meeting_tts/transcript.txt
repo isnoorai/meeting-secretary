@@ -1,0 +1,19 @@
+[00:00:00] Adena (Speaker 1): Hi everyone, I'm Adena, let's start, today we have three things, the big data report, the NLP lab, and our presentation.
+[00:00:09] Erlen (Speaker 2): Hello, my name is Erlen.
+[00:00:11] Erlen (Speaker 2): Hi, I'm Dana.
+[00:00:13] Adena (Speaker 1): First item, the big data report, what is still missing?
+[00:00:17] Erlen (Speaker 2): The results section is done, we still need the conclusion and the references.
+[00:00:22] Speaker 3: I think we should submit it on Friday, not earlier. The teacher said Friday is fine.
+[00:00:28] Adena (Speaker 1): Okay, so we agree, we submit the big data report on Friday
+[00:00:33] Speaker 3: Agreed
+[00:00:34] Adena (Speaker 1): Dana, can you write the conclusion by Thursday evening?
+[00:00:38] Speaker 3: Yes, I will write the conclusion by Thursday evening
+[00:00:42] Adena (Speaker 1): Second item, the NLP lab, the code works, but it is not on GitHub yet
+[00:00:48] Erlen (Speaker 2): I will check the code and push it to GitHub by Wednesday
+[00:00:51] Adena (Speaker 1): Good, someone should also ask the teacher about the report format
+[00:00:55] Adena (Speaker 1): Yes, someone should ask
+[00:00:59] Adena (Speaker 1): Third item, the presentation. Should it be 10 slides or 15?
+[00:01:03] Erlen (Speaker 2): I think 10 is enough.
+[00:01:05] Speaker 3: I would prefer 15. We have a lot of charts.
+[00:01:09] Adena (Speaker 1): Let's not decide now. We will ask the teacher next week.
+[00:01:13] Adena (Speaker 1): Okay, that's all for today. Thank you everyone.

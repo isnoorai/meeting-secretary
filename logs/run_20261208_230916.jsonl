@@ -1,0 +1,5 @@
+{"time": "2026-12-08T18:09:16+00:00", "elapsed_s": 0.1, "event": "run_started", "audio": "samples/test_meeting_tts.m4a", "output": "output/test_meeting_tts", "duration_s": 75.0, "llm_model": "llama-3.3-70b-versatile", "asr_model": "whisper-large-v3"}
+{"time": "2026-12-08T18:09:16+00:00", "elapsed_s": 0.32, "event": "audio_prepared", "wav": "output/test_meeting_tts/work/audio_16k_mono.wav", "mp3": "output/test_meeting_tts/work/audio_for_asr.mp3"}
+{"time": "2026-12-08T18:11:14+00:00", "elapsed_s": 118.44, "event": "diarization_done", "num_speakers": 2, "turns": 19, "talk_time": {"Speaker 1": "00:00:54", "Speaker 2": "00:00:11"}}
+{"time": "2026-12-08T18:11:17+00:00", "elapsed_s": 120.72, "event": "asr_done", "language": "en", "segments": 19, "words": 187}
+{"time": "2026-12-08T18:11:17+00:00", "elapsed_s": 120.72, "event": "transcript_built", "lines": 19}

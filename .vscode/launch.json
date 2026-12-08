@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Meeting Secretary: run on audio",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/secretary.py",
+      "args": ["${input:audioFile}"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Meeting Secretary: re-run protocol only (--reuse)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/secretary.py",
+      "args": ["${input:audioFile}", "--reuse"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "audioFile",
+      "type": "promptString",
+      "description": "Path to the meeting recording",
+      "default": "samples/meeting.m4a"
+    }
+  ]
+}

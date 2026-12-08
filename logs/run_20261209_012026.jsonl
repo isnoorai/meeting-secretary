@@ -1,0 +1,9 @@
+{"time": "2026-12-08T20:20:26+00:00", "elapsed_s": 0.26, "event": "run_started", "audio": "samples/ru_interview.m4a", "output": "output/ru_interview", "duration_s": 74.6, "llm_model": "openai/gpt-oss-120b", "asr_model": "whisper-large-v3"}
+{"time": "2026-12-08T20:20:27+00:00", "elapsed_s": 0.54, "event": "audio_prepared", "wav": "output/ru_interview/work/audio_16k_mono.wav", "mp3": "output/ru_interview/work/audio_for_asr.mp3"}
+{"time": "2026-12-08T20:21:16+00:00", "elapsed_s": 49.8, "event": "diarization_done", "num_speakers": 3, "turns": 42, "talk_time": {"Speaker 2": "00:00:28", "Speaker 3": "00:00:21", "Speaker 1": "00:00:19"}}
+{"time": "2026-12-08T20:21:18+00:00", "elapsed_s": 51.81, "event": "asr_done", "language": "ru", "segments": 27, "words": 172}
+{"time": "2026-12-08T20:21:18+00:00", "elapsed_s": 51.81, "event": "transcript_built", "lines": 29}
+{"time": "2026-12-08T20:21:18+00:00", "elapsed_s": 52.42, "event": "llm_call", "step": "speaker_names", "attempt": 1, "model": "openai/gpt-oss-120b", "prompt_tokens": 856, "completion_tokens": 170}
+{"time": "2026-12-08T20:21:21+00:00", "elapsed_s": 55.31, "event": "llm_call", "step": "protocol_draft", "attempt": 1, "model": "openai/gpt-oss-120b", "prompt_tokens": 1168, "completion_tokens": 1275}
+{"time": "2026-12-08T20:21:21+00:00", "elapsed_s": 55.31, "event": "validation", "round": 0, "problems": 0, "details": []}
+{"time": "2026-12-08T20:21:21+00:00", "elapsed_s": 55.31, "event": "run_finished", "decisions": 0, "action_items": 0, "open_questions": 1, "dropped": 0, "auto_fixes": 0}

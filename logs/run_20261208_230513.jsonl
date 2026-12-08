@@ -1,0 +1,2 @@
+{"time": "2026-12-08T18:05:15+00:00", "elapsed_s": 1.66, "event": "run_started", "audio": "samples/test_meeting_tts.m4a", "output": "output/test_meeting_tts", "duration_s": 75.0, "llm_model": "llama-3.3-70b-versatile", "asr_model": "whisper-large-v3"}
+{"time": "2026-12-08T18:05:15+00:00", "elapsed_s": 1.91, "event": "audio_prepared", "wav": "output/test_meeting_tts/work/audio_16k_mono.wav", "mp3": "output/test_meeting_tts/work/audio_for_asr.mp3"}

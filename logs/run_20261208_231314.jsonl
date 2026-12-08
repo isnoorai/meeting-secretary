@@ -1,0 +1,14 @@
+{"time": "2026-12-08T18:13:14+00:00", "elapsed_s": 0.09, "event": "run_started", "audio": "samples/test_meeting_tts.m4a", "output": "output/test_meeting_tts", "duration_s": 75.0, "llm_model": "openai/gpt-oss-120b", "asr_model": "whisper-large-v3"}
+{"time": "2026-12-08T18:13:14+00:00", "elapsed_s": 0.3, "event": "audio_prepared", "wav": "output/test_meeting_tts/work/audio_16k_mono.wav", "mp3": "output/test_meeting_tts/work/audio_for_asr.mp3"}
+{"time": "2026-12-08T18:13:14+00:00", "elapsed_s": 0.31, "event": "step_reused", "step": "diarization", "file": "output/test_meeting_tts/diarization.json"}
+{"time": "2026-12-08T18:13:14+00:00", "elapsed_s": 0.31, "event": "diarization_done", "num_speakers": 2, "turns": 19, "talk_time": {"Speaker 1": "00:00:54", "Speaker 2": "00:00:11"}}
+{"time": "2026-12-08T18:13:14+00:00", "elapsed_s": 0.31, "event": "step_reused", "step": "asr", "file": "output/test_meeting_tts/asr.json"}
+{"time": "2026-12-08T18:13:14+00:00", "elapsed_s": 0.31, "event": "asr_done", "language": "en", "segments": 19, "words": 187}
+{"time": "2026-12-08T18:13:14+00:00", "elapsed_s": 0.31, "event": "transcript_built", "lines": 19}
+{"time": "2026-12-08T18:13:17+00:00", "elapsed_s": 2.46, "event": "llm_call", "step": "speaker_names", "attempt": 1, "model": "openai/gpt-oss-120b", "prompt_tokens": 686, "completion_tokens": 420}
+{"time": "2026-12-08T18:13:17+00:00", "elapsed_s": 2.46, "event": "speaker_named", "speaker": "Speaker 1", "name": "A. Dana", "line_id": "L001"}
+{"time": "2026-12-08T18:13:17+00:00", "elapsed_s": 2.46, "event": "speaker_named", "speaker": "Speaker 2", "name": "Erlen", "line_id": "L002"}
+{"time": "2026-12-08T18:13:17+00:00", "elapsed_s": 2.46, "event": "speaker_name_rejected", "speaker": "Speaker 1", "name": "Dana", "line_id": "L003", "reason": "speaker already has a name"}
+{"time": "2026-12-08T18:13:23+00:00", "elapsed_s": 8.67, "event": "llm_call", "step": "protocol_draft", "attempt": 1, "model": "openai/gpt-oss-120b", "prompt_tokens": 989, "completion_tokens": 2707}
+{"time": "2026-12-08T18:13:23+00:00", "elapsed_s": 8.67, "event": "validation", "round": 0, "problems": 0, "details": []}
+{"time": "2026-12-08T18:13:23+00:00", "elapsed_s": 8.68, "event": "run_finished", "decisions": 1, "action_items": 5, "open_questions": 1, "dropped": 0, "auto_fixes": 0}

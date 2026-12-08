@@ -1,0 +1,173 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.179999,
+    "speaker": "Adena (Speaker 1)",
+    "text": "Hi everyone, I'm Adena, let's start, today we have three things, the big data report, the NLP lab, and our presentation.",
+    "id": "L001",
+    "time": "[00:00:00]",
+    "speaker_label": "Speaker 1"
+  },
+  {
+    "start": 9.04,
+    "end": 10.7,
+    "speaker": "Erlen (Speaker 2)",
+    "text": "Hello, my name is Erlen.",
+    "id": "L002",
+    "time": "[00:00:09]",
+    "speaker_label": "Speaker 2"
+  },
+  {
+    "start": 11.4,
+    "end": 12.7,
+    "speaker": "Erlen (Speaker 2)",
+    "text": "Hi, I'm Dana.",
+    "id": "L003",
+    "time": "[00:00:11]",
+    "speaker_label": "Speaker 2"
+  },
+  {
+    "start": 13.46,
+    "end": 16.66,
+    "speaker": "Adena (Speaker 1)",
+    "text": "First item, the big data report, what is still missing?",
+    "id": "L004",
+    "time": "[00:00:13]",
+    "speaker_label": "Speaker 1"
+  },
+  {
+    "start": 17.38,
+    "end": 21.32,
+    "speaker": "Erlen (Speaker 2)",
+    "text": "The results section is done, we still need the conclusion and the references.",
+    "id": "L005",
+    "time": "[00:00:17]",
+    "speaker_label": "Speaker 2"
+  },
+  {
+    "start": 22.26,
+    "end": 28.24,
+    "speaker": "Speaker 3",
+    "text": "I think we should submit it on Friday, not earlier. The teacher said Friday is fine.",
+    "id": "L006",
+    "time": "[00:00:22]",
+    "speaker_label": "Speaker 3"
+  },
+  {
+    "start": 28.24,
+    "end": 32.84,
+    "speaker": "Adena (Speaker 1)",
+    "text": "Okay, so we agree, we submit the big data report on Friday",
+    "id": "L007",
+    "time": "[00:00:28]",
+    "speaker_label": "Speaker 1"
+  },
+  {
+    "start": 32.84,
+    "end": 34.22,
+    "speaker": "Speaker 3",
+    "text": "Agreed",
+    "id": "L008",
+    "time": "[00:00:33]",
+    "speaker_label": "Speaker 3"
+  },
+  {
+    "start": 34.22,
+    "end": 37.7,
+    "speaker": "Adena (Speaker 1)",
+    "text": "Dana, can you write the conclusion by Thursday evening?",
+    "id": "L009",
+    "time": "[00:00:34]",
+    "speaker_label": "Speaker 1"
+  },
+  {
+    "start": 38.46,
+    "end": 41.94,
+    "speaker": "Speaker 3",
+    "text": "Yes, I will write the conclusion by Thursday evening",
+    "id": "L010",
+    "time": "[00:00:38]",
+    "speaker_label": "Speaker 3"
+  },
+  {
+    "start": 41.94,
+    "end": 47.52,
+    "speaker": "Adena (Speaker 1)",
+    "text": "Second item, the NLP lab, the code works, but it is not on GitHub yet",
+    "id": "L011",
+    "time": "[00:00:42]",
+    "speaker_label": "Speaker 1"
+  },
+  {
+    "start": 47.52,
+    "end": 50.88,
+    "speaker": "Erlen (Speaker 2)",
+    "text": "I will check the code and push it to GitHub by Wednesday",
+    "id": "L012",
+    "time": "[00:00:48]",
+    "speaker_label": "Speaker 2"
+  },
+  {
+    "start": 50.88,
+    "end": 55.239998,
+    "speaker": "Adena (Speaker 1)",
+    "text": "Good, someone should also ask the teacher about the report format",
+    "id": "L013",
+    "time": "[00:00:51]",
+    "speaker_label": "Speaker 1"
+  },
+  {
+    "start": 55.239998,
+    "end": 58.04,
+    "speaker": "Adena (Speaker 1)",
+    "text": "Yes, someone should ask",
+    "id": "L014",
+    "time": "[00:00:55]",
+    "speaker_label": "Speaker 1"
+  },
+  {
+    "start": 58.76,
+    "end": 62.499996,
+    "speaker": "Adena (Speaker 1)",
+    "text": "Third item, the presentation. Should it be 10 slides or 15?",
+    "id": "L015",
+    "time": "[00:00:59]",
+    "speaker_label": "Speaker 1"
+  },
+  {
+    "start": 63.079998,
+    "end": 64.619995,
+    "speaker": "Erlen (Speaker 2)",
+    "text": "I think 10 is enough.",
+    "id": "L016",
+    "time": "[00:01:03]",
+    "speaker_label": "Speaker 2"
+  },
+  {
+    "start": 65.28,
+    "end": 68.439995,
+    "speaker": "Speaker 3",
+    "text": "I would prefer 15. We have a lot of charts.",
+    "id": "L017",
+    "time": "[00:01:05]",
+    "speaker_label": "Speaker 3"
+  },
+  {
+    "start": 69.21999,
+    "end": 72.7,
+    "speaker": "Adena (Speaker 1)",
+    "text": "Let's not decide now. We will ask the teacher next week.",
+    "id": "L018",
+    "time": "[00:01:09]",
+    "speaker_label": "Speaker 1"
+  },
+  {
+    "start": 73.34,
+    "end": 76.28,
+    "speaker": "Adena (Speaker 1)",
+    "text": "Okay, that's all for today. Thank you everyone.",
+    "id": "L019",
+    "time": "[00:01:13]",
+    "speaker_label": "Speaker 1"
+  }
+]

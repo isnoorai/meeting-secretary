@@ -1,0 +1,12 @@
+{"time": "2026-12-08T18:16:15+00:00", "elapsed_s": 0.02, "event": "run_started", "audio": "samples/test_meeting_tts.m4a", "output": "output/test_meeting_tts", "duration_s": 77.2, "llm_model": "openai/gpt-oss-120b", "asr_model": "whisper-large-v3"}
+{"time": "2026-12-08T18:16:15+00:00", "elapsed_s": 0.21, "event": "audio_prepared", "wav": "output/test_meeting_tts/work/audio_16k_mono.wav", "mp3": "output/test_meeting_tts/work/audio_for_asr.mp3"}
+{"time": "2026-12-08T18:17:05+00:00", "elapsed_s": 50.12, "event": "diarization_done", "num_speakers": 3, "turns": 21, "talk_time": {"Speaker 1": "00:00:41", "Speaker 3": "00:00:13", "Speaker 2": "00:00:12"}}
+{"time": "2026-12-08T18:17:07+00:00", "elapsed_s": 51.62, "event": "asr_done", "language": "en", "segments": 19, "words": 186}
+{"time": "2026-12-08T18:17:07+00:00", "elapsed_s": 51.62, "event": "transcript_built", "lines": 19}
+{"time": "2026-12-08T18:17:08+00:00", "elapsed_s": 52.81, "event": "llm_call", "step": "speaker_names", "attempt": 1, "model": "openai/gpt-oss-120b", "prompt_tokens": 685, "completion_tokens": 216}
+{"time": "2026-12-08T18:17:08+00:00", "elapsed_s": 52.81, "event": "speaker_named", "speaker": "Speaker 1", "name": "Adena", "line_id": "L001"}
+{"time": "2026-12-08T18:17:08+00:00", "elapsed_s": 52.81, "event": "speaker_named", "speaker": "Speaker 2", "name": "Erlen", "line_id": "L002"}
+{"time": "2026-12-08T18:17:08+00:00", "elapsed_s": 52.81, "event": "speaker_name_rejected", "speaker": "Speaker 2", "name": "Dana", "line_id": "L003", "reason": "speaker already has a name"}
+{"time": "2026-12-08T18:17:13+00:00", "elapsed_s": 58.01, "event": "llm_call", "step": "protocol_draft", "attempt": 1, "model": "openai/gpt-oss-120b", "prompt_tokens": 1042, "completion_tokens": 2316}
+{"time": "2026-12-08T18:17:13+00:00", "elapsed_s": 58.01, "event": "validation", "round": 0, "problems": 0, "details": []}
+{"time": "2026-12-08T18:17:13+00:00", "elapsed_s": 58.01, "event": "run_finished", "decisions": 1, "action_items": 4, "open_questions": 1, "dropped": 0, "auto_fixes": 0}

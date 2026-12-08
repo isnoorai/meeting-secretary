@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# large/working files
+output/*/work/
+*.wav
+samples/*.mp3
+samples/*.m4a
+
+# keep results and logs you want to submit: remove the two lines below if you do
+# output/
+# logs/

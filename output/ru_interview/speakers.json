@@ -1,0 +1,26 @@
+{
+  "num_speakers": 3,
+  "speakers": [
+    {
+      "speaker": "Speaker 2",
+      "talk_time_s": 28.0,
+      "talk_time": "00:00:28",
+      "share_percent": 41.2,
+      "turns": 20
+    },
+    {
+      "speaker": "Speaker 3",
+      "talk_time_s": 20.6,
+      "talk_time": "00:00:21",
+      "share_percent": 30.3,
+      "turns": 7
+    },
+    {
+      "speaker": "Speaker 1",
+      "talk_time_s": 19.4,
+      "talk_time": "00:00:19",
+      "share_percent": 28.5,
+      "turns": 15
+    }
+  ]
+}

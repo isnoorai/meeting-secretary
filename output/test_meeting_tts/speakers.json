@@ -1,0 +1,26 @@
+{
+  "num_speakers": 3,
+  "speakers": [
+    {
+      "speaker": "Adena (Speaker 1)",
+      "talk_time_s": 41.2,
+      "talk_time": "00:00:41",
+      "share_percent": 61.8,
+      "turns": 10
+    },
+    {
+      "speaker": "Speaker 3",
+      "talk_time_s": 13.5,
+      "talk_time": "00:00:13",
+      "share_percent": 20.2,
+      "turns": 6
+    },
+    {
+      "speaker": "Erlen (Speaker 2)",
+      "talk_time_s": 12.1,
+      "talk_time": "00:00:12",
+      "share_percent": 18.1,
+      "turns": 5
+    }
+  ]
+}

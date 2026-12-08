@@ -1,0 +1,1032 @@
+{
+  "language": "English",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.179999,
+      "text": "Hi everyone, I'm Adena, let's start, today we have three things, the big data report, the NLP lab, and our presentation."
+    },
+    {
+      "start": 9.04,
+      "end": 10.7,
+      "text": "Hello, my name is Erlen."
+    },
+    {
+      "start": 11.4,
+      "end": 12.7,
+      "text": "Hi, I'm Dana."
+    },
+    {
+      "start": 13.46,
+      "end": 16.66,
+      "text": "First item, the big data report, what is still missing?"
+    },
+    {
+      "start": 17.38,
+      "end": 21.32,
+      "text": "The results section is done, we still need the conclusion and the references."
+    },
+    {
+      "start": 22.26,
+      "end": 28.24,
+      "text": "I think we should submit it on Friday, not earlier. The teacher said Friday is fine."
+    },
+    {
+      "start": 28.24,
+      "end": 32.84,
+      "text": "Okay, so we agree, we submit the big data report on Friday"
+    },
+    {
+      "start": 32.84,
+      "end": 34.22,
+      "text": "Agreed"
+    },
+    {
+      "start": 34.22,
+      "end": 37.7,
+      "text": "Dana, can you write the conclusion by Thursday evening?"
+    },
+    {
+      "start": 38.46,
+      "end": 41.94,
+      "text": "Yes, I will write the conclusion by Thursday evening"
+    },
+    {
+      "start": 41.94,
+      "end": 47.52,
+      "text": "Second item, the NLP lab, the code works, but it is not on GitHub yet"
+    },
+    {
+      "start": 47.52,
+      "end": 50.88,
+      "text": "I will check the code and push it to GitHub by Wednesday"
+    },
+    {
+      "start": 50.88,
+      "end": 55.239998,
+      "text": "Good, someone should also ask the teacher about the report format"
+    },
+    {
+      "start": 55.239998,
+      "end": 58.04,
+      "text": "Yes, someone should ask"
+    },
+    {
+      "start": 58.76,
+      "end": 62.499996,
+      "text": "Third item, the presentation. Should it be 10 slides or 15?"
+    },
+    {
+      "start": 63.079998,
+      "end": 64.619995,
+      "text": "I think 10 is enough."
+    },
+    {
+      "start": 65.28,
+      "end": 68.439995,
+      "text": "I would prefer 15. We have a lot of charts."
+    },
+    {
+      "start": 69.21999,
+      "end": 72.7,
+      "text": "Let's not decide now. We will ask the teacher next week."
+    },
+    {
+      "start": 73.34,
+      "end": 76.28,
+      "text": "Okay, that's all for today. Thank you everyone."
+    }
+  ],
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.22,
+      "word": "Hi"
+    },
+    {
+      "start": 0.22,
+      "end": 1.14,
+      "word": "everyone,"
+    },
+    {
+      "start": 1.14,
+      "end": 1.32,
+      "word": "I'm"
+    },
+    {
+      "start": 1.32,
+      "end": 1.96,
+      "word": "Adena,"
+    },
+    {
+      "start": 1.96,
+      "end": 2.36,
+      "word": "let's"
+    },
+    {
+      "start": 2.36,
+      "end": 3.04,
+      "word": "start,"
+    },
+    {
+      "start": 3.04,
+      "end": 3.3,
+      "word": "today"
+    },
+    {
+      "start": 3.3,
+      "end": 3.48,
+      "word": "we"
+    },
+    {
+      "start": 3.48,
+      "end": 3.68,
+      "word": "have"
+    },
+    {
+      "start": 3.68,
+      "end": 3.86,
+      "word": "three"
+    },
+    {
+      "start": 3.86,
+      "end": 4.6,
+      "word": "things,"
+    },
+    {
+      "start": 4.6,
+      "end": 4.7,
+      "word": "the"
+    },
+    {
+      "start": 4.7,
+      "end": 4.9,
+      "word": "big"
+    },
+    {
+      "start": 4.9,
+      "end": 5.16,
+      "word": "data"
+    },
+    {
+      "start": 5.16,
+      "end": 5.96,
+      "word": "report,"
+    },
+    {
+      "start": 5.96,
+      "end": 6.04,
+      "word": "the"
+    },
+    {
+      "start": 6.04,
+      "end": 6.56,
+      "word": "NLP"
+    },
+    {
+      "start": 6.56,
+      "end": 7.2,
+      "word": "lab,"
+    },
+    {
+      "start": 7.2,
+      "end": 7.34,
+      "word": "and"
+    },
+    {
+      "start": 7.34,
+      "end": 7.48,
+      "word": "our"
+    },
+    {
+      "start": 7.48,
+      "end": 8.66,
+      "word": "presentation."
+    },
+    {
+      "start": 9.06,
+      "end": 9.7,
+      "word": "Hello,"
+    },
+    {
+      "start": 9.7,
+      "end": 9.94,
+      "word": "my"
+    },
+    {
+      "start": 9.94,
+      "end": 10.18,
+      "word": "name"
+    },
+    {
+      "start": 10.18,
+      "end": 10.36,
+      "word": "is"
+    },
+    {
+      "start": 10.36,
+      "end": 11.1,
+      "word": "Erlen."
+    },
+    {
+      "start": 11.44,
+      "end": 12.06,
+      "word": "Hi,"
+    },
+    {
+      "start": 12.06,
+      "end": 12.38,
+      "word": "I'm"
+    },
+    {
+      "start": 12.38,
+      "end": 12.68,
+      "word": "Dana."
+    },
+    {
+      "start": 13.5,
+      "end": 13.76,
+      "word": "First"
+    },
+    {
+      "start": 13.76,
+      "end": 14.32,
+      "word": "item,"
+    },
+    {
+      "start": 14.32,
+      "end": 14.54,
+      "word": "the"
+    },
+    {
+      "start": 14.54,
+      "end": 14.72,
+      "word": "big"
+    },
+    {
+      "start": 14.72,
+      "end": 15.0,
+      "word": "data"
+    },
+    {
+      "start": 15.0,
+      "end": 15.78,
+      "word": "report,"
+    },
+    {
+      "start": 15.78,
+      "end": 15.96,
+      "word": "what"
+    },
+    {
+      "start": 15.96,
+      "end": 16.1,
+      "word": "is"
+    },
+    {
+      "start": 16.1,
+      "end": 16.32,
+      "word": "still"
+    },
+    {
+      "start": 16.32,
+      "end": 17.14,
+      "word": "missing?"
+    },
+    {
+      "start": 17.46,
+      "end": 17.58,
+      "word": "The"
+    },
+    {
+      "start": 17.58,
+      "end": 18.0,
+      "word": "results"
+    },
+    {
+      "start": 18.0,
+      "end": 18.42,
+      "word": "section"
+    },
+    {
+      "start": 18.42,
+      "end": 18.64,
+      "word": "is"
+    },
+    {
+      "start": 18.64,
+      "end": 19.26,
+      "word": "done,"
+    },
+    {
+      "start": 19.26,
+      "end": 19.38,
+      "word": "we"
+    },
+    {
+      "start": 19.38,
+      "end": 19.68,
+      "word": "still"
+    },
+    {
+      "start": 19.68,
+      "end": 19.92,
+      "word": "need"
+    },
+    {
+      "start": 19.92,
+      "end": 20.06,
+      "word": "the"
+    },
+    {
+      "start": 20.06,
+      "end": 20.56,
+      "word": "conclusion"
+    },
+    {
+      "start": 20.56,
+      "end": 20.76,
+      "word": "and"
+    },
+    {
+      "start": 20.76,
+      "end": 20.86,
+      "word": "the"
+    },
+    {
+      "start": 20.86,
+      "end": 21.8,
+      "word": "references."
+    },
+    {
+      "start": 22.3,
+      "end": 22.46,
+      "word": "I"
+    },
+    {
+      "start": 22.46,
+      "end": 22.74,
+      "word": "think"
+    },
+    {
+      "start": 22.74,
+      "end": 22.9,
+      "word": "we"
+    },
+    {
+      "start": 22.9,
+      "end": 23.12,
+      "word": "should"
+    },
+    {
+      "start": 23.12,
+      "end": 23.56,
+      "word": "submit"
+    },
+    {
+      "start": 23.56,
+      "end": 23.76,
+      "word": "it"
+    },
+    {
+      "start": 23.76,
+      "end": 23.96,
+      "word": "on"
+    },
+    {
+      "start": 23.96,
+      "end": 24.76,
+      "word": "Friday,"
+    },
+    {
+      "start": 24.76,
+      "end": 25.16,
+      "word": "not"
+    },
+    {
+      "start": 25.16,
+      "end": 26.3,
+      "word": "earlier."
+    },
+    {
+      "start": 26.3,
+      "end": 26.42,
+      "word": "The"
+    },
+    {
+      "start": 26.42,
+      "end": 26.88,
+      "word": "teacher"
+    },
+    {
+      "start": 26.88,
+      "end": 27.2,
+      "word": "said"
+    },
+    {
+      "start": 27.2,
+      "end": 27.6,
+      "word": "Friday"
+    },
+    {
+      "start": 27.6,
+      "end": 27.86,
+      "word": "is"
+    },
+    {
+      "start": 27.86,
+      "end": 28.7,
+      "word": "fine."
+    },
+    {
+      "start": 29.0,
+      "end": 29.62,
+      "word": "Okay,"
+    },
+    {
+      "start": 29.62,
+      "end": 29.88,
+      "word": "so"
+    },
+    {
+      "start": 29.88,
+      "end": 30.1,
+      "word": "we"
+    },
+    {
+      "start": 30.1,
+      "end": 30.72,
+      "word": "agree,"
+    },
+    {
+      "start": 30.72,
+      "end": 30.84,
+      "word": "we"
+    },
+    {
+      "start": 30.84,
+      "end": 31.18,
+      "word": "submit"
+    },
+    {
+      "start": 31.18,
+      "end": 31.38,
+      "word": "the"
+    },
+    {
+      "start": 31.38,
+      "end": 31.56,
+      "word": "big"
+    },
+    {
+      "start": 31.56,
+      "end": 31.84,
+      "word": "data"
+    },
+    {
+      "start": 31.84,
+      "end": 32.14,
+      "word": "report"
+    },
+    {
+      "start": 32.14,
+      "end": 32.42,
+      "word": "on"
+    },
+    {
+      "start": 32.42,
+      "end": 32.78,
+      "word": "Friday"
+    },
+    {
+      "start": 32.82,
+      "end": 34.16,
+      "word": "Agreed"
+    },
+    {
+      "start": 34.76,
+      "end": 35.32,
+      "word": "Dana,"
+    },
+    {
+      "start": 35.32,
+      "end": 35.52,
+      "word": "can"
+    },
+    {
+      "start": 35.52,
+      "end": 35.7,
+      "word": "you"
+    },
+    {
+      "start": 35.7,
+      "end": 35.94,
+      "word": "write"
+    },
+    {
+      "start": 35.94,
+      "end": 36.06,
+      "word": "the"
+    },
+    {
+      "start": 36.06,
+      "end": 36.54,
+      "word": "conclusion"
+    },
+    {
+      "start": 36.54,
+      "end": 36.88,
+      "word": "by"
+    },
+    {
+      "start": 36.88,
+      "end": 37.3,
+      "word": "Thursday"
+    },
+    {
+      "start": 37.3,
+      "end": 38.12,
+      "word": "evening?"
+    },
+    {
+      "start": 38.52,
+      "end": 39.14,
+      "word": "Yes,"
+    },
+    {
+      "start": 39.14,
+      "end": 39.38,
+      "word": "I"
+    },
+    {
+      "start": 39.38,
+      "end": 39.52,
+      "word": "will"
+    },
+    {
+      "start": 39.52,
+      "end": 39.82,
+      "word": "write"
+    },
+    {
+      "start": 39.82,
+      "end": 39.98,
+      "word": "the"
+    },
+    {
+      "start": 39.98,
+      "end": 40.4,
+      "word": "conclusion"
+    },
+    {
+      "start": 40.4,
+      "end": 40.86,
+      "word": "by"
+    },
+    {
+      "start": 40.86,
+      "end": 41.32,
+      "word": "Thursday"
+    },
+    {
+      "start": 41.32,
+      "end": 41.86,
+      "word": "evening"
+    },
+    {
+      "start": 42.66,
+      "end": 42.98,
+      "word": "Second"
+    },
+    {
+      "start": 42.98,
+      "end": 43.66,
+      "word": "item,"
+    },
+    {
+      "start": 43.66,
+      "end": 43.84,
+      "word": "the"
+    },
+    {
+      "start": 43.84,
+      "end": 44.3,
+      "word": "NLP"
+    },
+    {
+      "start": 44.3,
+      "end": 44.92,
+      "word": "lab,"
+    },
+    {
+      "start": 44.92,
+      "end": 45.1,
+      "word": "the"
+    },
+    {
+      "start": 45.1,
+      "end": 45.36,
+      "word": "code"
+    },
+    {
+      "start": 45.36,
+      "end": 46.1,
+      "word": "works,"
+    },
+    {
+      "start": 46.1,
+      "end": 46.2,
+      "word": "but"
+    },
+    {
+      "start": 46.2,
+      "end": 46.34,
+      "word": "it"
+    },
+    {
+      "start": 46.34,
+      "end": 46.48,
+      "word": "is"
+    },
+    {
+      "start": 46.48,
+      "end": 46.66,
+      "word": "not"
+    },
+    {
+      "start": 46.66,
+      "end": 46.86,
+      "word": "on"
+    },
+    {
+      "start": 46.86,
+      "end": 47.08,
+      "word": "GitHub"
+    },
+    {
+      "start": 47.08,
+      "end": 47.46,
+      "word": "yet"
+    },
+    {
+      "start": 47.02,
+      "end": 48.32,
+      "word": "I"
+    },
+    {
+      "start": 48.32,
+      "end": 48.5,
+      "word": "will"
+    },
+    {
+      "start": 48.5,
+      "end": 48.8,
+      "word": "check"
+    },
+    {
+      "start": 48.8,
+      "end": 48.96,
+      "word": "the"
+    },
+    {
+      "start": 48.96,
+      "end": 49.2,
+      "word": "code"
+    },
+    {
+      "start": 49.2,
+      "end": 49.36,
+      "word": "and"
+    },
+    {
+      "start": 49.36,
+      "end": 49.64,
+      "word": "push"
+    },
+    {
+      "start": 49.64,
+      "end": 49.78,
+      "word": "it"
+    },
+    {
+      "start": 49.78,
+      "end": 49.88,
+      "word": "to"
+    },
+    {
+      "start": 49.88,
+      "end": 50.18,
+      "word": "GitHub"
+    },
+    {
+      "start": 50.18,
+      "end": 50.44,
+      "word": "by"
+    },
+    {
+      "start": 50.44,
+      "end": 50.82,
+      "word": "Wednesday"
+    },
+    {
+      "start": 50.38,
+      "end": 52.16,
+      "word": "Good,"
+    },
+    {
+      "start": 52.16,
+      "end": 52.62,
+      "word": "someone"
+    },
+    {
+      "start": 52.62,
+      "end": 52.86,
+      "word": "should"
+    },
+    {
+      "start": 52.86,
+      "end": 53.16,
+      "word": "also"
+    },
+    {
+      "start": 53.16,
+      "end": 53.5,
+      "word": "ask"
+    },
+    {
+      "start": 53.5,
+      "end": 53.64,
+      "word": "the"
+    },
+    {
+      "start": 53.64,
+      "end": 53.94,
+      "word": "teacher"
+    },
+    {
+      "start": 53.94,
+      "end": 54.28,
+      "word": "about"
+    },
+    {
+      "start": 54.28,
+      "end": 54.46,
+      "word": "the"
+    },
+    {
+      "start": 54.46,
+      "end": 54.82,
+      "word": "report"
+    },
+    {
+      "start": 54.82,
+      "end": 55.28,
+      "word": "format"
+    },
+    {
+      "start": 54.74,
+      "end": 56.76,
+      "word": "Yes,"
+    },
+    {
+      "start": 56.76,
+      "end": 57.32,
+      "word": "someone"
+    },
+    {
+      "start": 57.32,
+      "end": 57.54,
+      "word": "should"
+    },
+    {
+      "start": 57.54,
+      "end": 58.1,
+      "word": "ask"
+    },
+    {
+      "start": 58.76,
+      "end": 58.98,
+      "word": "Third"
+    },
+    {
+      "start": 58.98,
+      "end": 59.62,
+      "word": "item,"
+    },
+    {
+      "start": 59.62,
+      "end": 59.7,
+      "word": "the"
+    },
+    {
+      "start": 59.7,
+      "end": 60.94,
+      "word": "presentation."
+    },
+    {
+      "start": 60.94,
+      "end": 61.02,
+      "word": "Should"
+    },
+    {
+      "start": 61.02,
+      "end": 61.16,
+      "word": "it"
+    },
+    {
+      "start": 61.16,
+      "end": 61.32,
+      "word": "be"
+    },
+    {
+      "start": 61.32,
+      "end": 61.52,
+      "word": "10"
+    },
+    {
+      "start": 61.52,
+      "end": 61.92,
+      "word": "slides"
+    },
+    {
+      "start": 61.92,
+      "end": 62.1,
+      "word": "or"
+    },
+    {
+      "start": 62.1,
+      "end": 62.44,
+      "word": "15?"
+    },
+    {
+      "start": 63.36,
+      "end": 63.54,
+      "word": "I"
+    },
+    {
+      "start": 63.54,
+      "end": 63.84,
+      "word": "think"
+    },
+    {
+      "start": 63.84,
+      "end": 64.06,
+      "word": "10"
+    },
+    {
+      "start": 64.06,
+      "end": 64.24,
+      "word": "is"
+    },
+    {
+      "start": 64.24,
+      "end": 65.1,
+      "word": "enough."
+    },
+    {
+      "start": 65.34,
+      "end": 65.5,
+      "word": "I"
+    },
+    {
+      "start": 65.5,
+      "end": 65.68,
+      "word": "would"
+    },
+    {
+      "start": 65.68,
+      "end": 66.1,
+      "word": "prefer"
+    },
+    {
+      "start": 66.1,
+      "end": 67.0,
+      "word": "15."
+    },
+    {
+      "start": 67.0,
+      "end": 67.18,
+      "word": "We"
+    },
+    {
+      "start": 67.18,
+      "end": 67.44,
+      "word": "have"
+    },
+    {
+      "start": 67.44,
+      "end": 67.6,
+      "word": "a"
+    },
+    {
+      "start": 67.6,
+      "end": 67.9,
+      "word": "lot"
+    },
+    {
+      "start": 67.9,
+      "end": 68.1,
+      "word": "of"
+    },
+    {
+      "start": 68.1,
+      "end": 68.42,
+      "word": "charts."
+    },
+    {
+      "start": 69.32,
+      "end": 69.58,
+      "word": "Let's"
+    },
+    {
+      "start": 69.58,
+      "end": 69.8,
+      "word": "not"
+    },
+    {
+      "start": 69.8,
+      "end": 70.22,
+      "word": "decide"
+    },
+    {
+      "start": 70.22,
+      "end": 70.88,
+      "word": "now."
+    },
+    {
+      "start": 70.88,
+      "end": 70.98,
+      "word": "We"
+    },
+    {
+      "start": 70.98,
+      "end": 71.16,
+      "word": "will"
+    },
+    {
+      "start": 71.16,
+      "end": 71.44,
+      "word": "ask"
+    },
+    {
+      "start": 71.44,
+      "end": 71.58,
+      "word": "the"
+    },
+    {
+      "start": 71.58,
+      "end": 71.9,
+      "word": "teacher"
+    },
+    {
+      "start": 71.9,
+      "end": 72.26,
+      "word": "next"
+    },
+    {
+      "start": 72.26,
+      "end": 73.18,
+      "word": "week."
+    },
+    {
+      "start": 73.44,
+      "end": 74.06,
+      "word": "Okay,"
+    },
+    {
+      "start": 74.06,
+      "end": 74.38,
+      "word": "that's"
+    },
+    {
+      "start": 74.38,
+      "end": 74.52,
+      "word": "all"
+    },
+    {
+      "start": 74.52,
+      "end": 74.68,
+      "word": "for"
+    },
+    {
+      "start": 74.68,
+      "end": 75.48,
+      "word": "today."
+    },
+    {
+      "start": 75.48,
+      "end": 75.72,
+      "word": "Thank"
+    },
+    {
+      "start": 75.72,
+      "end": 75.88,
+      "word": "you"
+    },
+    {
+      "start": 75.88,
+      "end": 76.76,
+      "word": "everyone."
+    }
+  ]
+}

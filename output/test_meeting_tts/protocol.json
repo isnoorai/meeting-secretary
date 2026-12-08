@@ -1,0 +1,118 @@
+{
+  "title": "Planning of Big Data Report, NLP Lab, and Presentation",
+  "language": "en",
+  "participants": [
+    "Adena (Speaker 1)",
+    "Erlen (Speaker 2)",
+    "Speaker 3"
+  ],
+  "agenda": [
+    {
+      "title": "Big Data Report",
+      "discussion": "The team reviewed the status of the report, noting that the results section is complete but the conclusion and references are missing. They agreed to submit the report on Friday and assigned the writing of the conclusion to a team member.",
+      "line_ids": [
+        "L004",
+        "L005",
+        "L006",
+        "L007",
+        "L008",
+        "L009",
+        "L010"
+      ],
+      "times": [
+        "[00:00:13]",
+        "[00:00:17]",
+        "[00:00:22]",
+        "[00:00:28]",
+        "[00:00:33]",
+        "[00:00:34]",
+        "[00:00:38]"
+      ]
+    },
+    {
+      "title": "NLP Lab",
+      "discussion": "The code for the lab works but has not yet been uploaded to GitHub. One member will verify the code and push it to the repository, and the team noted the need to ask the teacher about the report format.",
+      "line_ids": [
+        "L011",
+        "L012",
+        "L013",
+        "L014"
+      ],
+      "times": [
+        "[00:00:42]",
+        "[00:00:48]",
+        "[00:00:51]",
+        "[00:00:55]"
+      ]
+    },
+    {
+      "title": "Presentation Slides",
+      "discussion": "The group discussed the appropriate length of the presentation, with suggestions for both 10 and 15 slides. No decision was made; they plan to consult the teacher next week.",
+      "line_ids": [
+        "L015",
+        "L016",
+        "L017",
+        "L018"
+      ],
+      "times": [
+        "[00:00:59]",
+        "[00:01:03]",
+        "[00:01:05]",
+        "[00:01:09]"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "text": "Submit the big data report on Friday",
+      "line_id": "L007",
+      "quote": "Okay, so we agree, we submit the big data report on Friday",
+      "time": "[00:00:28]"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Write the conclusion for the big data report",
+      "owner": "Speaker 3",
+      "deadline": "Thursday evening",
+      "line_id": "L010",
+      "quote": "Yes, I will write the conclusion by Thursday evening",
+      "time": "[00:00:38]"
+    },
+    {
+      "task": "Push the NLP lab code to GitHub",
+      "owner": "Erlen (Speaker 2)",
+      "deadline": "Wednesday",
+      "line_id": "L012",
+      "quote": "push it to GitHub by Wednesday",
+      "time": "[00:00:48]"
+    },
+    {
+      "task": "Ask the teacher about the report format",
+      "owner": "not stated",
+      "deadline": "not stated",
+      "line_id": "L013",
+      "quote": "ask the teacher about the report format",
+      "time": "[00:00:51]"
+    },
+    {
+      "task": "Ask the teacher about the presentation slide count",
+      "owner": "Adena (Speaker 1)",
+      "deadline": "next week",
+      "line_id": "L018",
+      "quote": "We will ask the teacher next week",
+      "time": "[00:01:09]"
+    }
+  ],
+  "open_questions": [
+    {
+      "question": "Should the presentation be 10 slides or 15?",
+      "line_id": "L015",
+      "time": "[00:00:59]"
+    }
+  ],
+  "checks": {
+    "auto_fixes": [],
+    "dropped_items": []
+  }
+}
